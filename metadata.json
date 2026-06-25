@@ -1,0 +1,6 @@
+{
+  "name": "CampusFound",
+  "description": "Premium university portal for recovering lost items. Fast, secure, and built specifically for the academic community.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
